@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sakala Invitation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Merienda:wght@600;800&display=swap');
+    
+    .font-wavy-script { font-family: 'Dancing Script', cursive; }
+    .font-wavy-bold { font-family: 'Merienda', cursive; }
+ 
+    /* Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transition: all 1000ms ease-out;
+    }
+    .reveal-up { transform: translateY(3rem); }
+    .reveal-down { transform: translateY(-3rem); }
+    .reveal-left { transform: translateX(3rem); }
+    .reveal-right { transform: translateX(-3rem); }
+    
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translate(0, 0);
+    }
+  </style>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          animation: {
+            'spin-slow': 'spin 10s linear infinite',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="min-h-screen bg-[#e8e6e1] text-slate-800 font-sans selection:bg-emerald-500/30 overflow-x-hidden relative">
+ 
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" class="fixed top-0 left-0 h-1 bg-emerald-600 z-50 transition-all duration-150 ease-out" style="width: 0%"></div>
+ 
+  <!-- Background Elements -->
+  <div class="fixed inset-0 pointer-events-none z-0">
+    <div class="absolute top-0 left-1/4 w-96 h-96 bg-emerald-600/10 rounded-full blur-[128px]"></div>
+    <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-amber-600/10 rounded-full blur-[128px]"></div>
+    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80')] opacity-20 bg-cover bg-center mix-blend-multiply"></div>
+  </div>
+ 
+  <main class="relative z-10">
+    <!-- Hero Section -->
+    <section class="min-h-screen flex flex-col items-center justify-center p-6 relative">
+      <div class="reveal reveal-down">
+        <p class="text-emerald-700 font-wavy-script text-3xl md:text-4xl mb-4 text-center">
+          We cordially invite you and your family to grace the auspicious housewarming ceremony of our new home
+        </p>
+      </div>
+      
+      <div class="reveal reveal-up" data-delay="200">
+        <h1 class="text-7xl md:text-8xl lg:text-9xl font-wavy-bold tracking-tight bg-clip-text text-transparent bg-gradient-to-br from-slate-900 via-slate-700 to-slate-800 mb-4 text-center drop-shadow-sm pb-4">
+          SAKALA
+        </h1>
+      </div>
+ 
+      <div class="reveal reveal-up" data-delay="400">
+        <div class="flex items-center gap-4 mt-4 text-slate-500">
+          <span class="h-px w-12 bg-slate-400"></span>
+          <p class="tracking-widest uppercase text-xs font-semibold">New Beginnings</p>
+          <span class="h-px w-12 bg-slate-400"></span>
+        </div>
+      </div>
+ 
+      <div class="reveal reveal-up" data-delay="600">
+        <div class="mt-16 md:mt-24 max-w-2xl text-center px-8 relative">
+          <span class="absolute -top-8 left-0 md:-left-4 text-7xl text-emerald-600/20 font-serif leading-none">"</span>
+          <p class="text-xl md:text-2xl text-slate-700 italic font-medium leading-relaxed relative z-10">
+            A house is made of brick and stone, but a home is made of love alone. Join us as we step into our new beginning and fill it with cherished memories.
+          </p>
+          <span class="absolute -bottom-12 right-0 md:-right-4 text-7xl text-emerald-600/20 font-serif leading-none">"</span>
+        </div>
+      </div>
+ 
+      <div class="absolute bottom-12 animate-bounce opacity-70">
+        <i data-lucide="chevron-down" class="w-8 h-8 text-emerald-700"></i>
+      </div>
+    </section>
+ 
+    <!-- Schedule Section -->
+    <section class="py-24 px-6 max-w-5xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="reveal reveal-right">
+          <div class="p-8 rounded-2xl bg-white/60 border border-white/80 backdrop-blur-xl hover:bg-white/80 shadow-sm transition-colors group h-full">
+            <i data-lucide="calendar" class="w-10 h-10 text-emerald-600 mb-6 group-hover:scale-110 transition-transform duration-500"></i>
+            <h3 class="text-2xl font-bold text-slate-900 mb-2">The Date</h3>
+            <p class="text-slate-700 text-lg font-medium">Monday</p>
+            <p class="text-3xl text-slate-900 font-light mt-2">20 April 2026</p>
+          </div>
+        </div>
+ 
+        <div class="space-y-8">
+          <div class="reveal reveal-left" data-delay="200">
+            <div class="p-8 rounded-2xl bg-white/60 border border-white/80 backdrop-blur-xl flex items-start gap-6 hover:border-emerald-500/30 shadow-sm transition-colors">
+              <i data-lucide="clock" class="w-8 h-8 text-amber-600 flex-shrink-0"></i>
+              <div>
+                <h3 class="text-xl font-bold text-slate-900 mb-1">Muhurtham</h3>
+                <p class="text-slate-700 font-medium">09:00 AM – 10:00 AM</p>
+              </div>
+            </div>
+          </div>
+ 
+          <div class="reveal reveal-left" data-delay="400">
+            <div class="p-8 rounded-2xl bg-white/60 border border-white/80 backdrop-blur-xl flex items-start gap-6 hover:border-emerald-500/30 shadow-sm transition-colors">
+              <i data-lucide="utensils" class="w-8 h-8 text-amber-600 flex-shrink-0"></i>
+              <div>
+                <h3 class="text-xl font-bold text-slate-900 mb-1">Lunch</h3>
+                <p class="text-slate-700 font-medium">12:30 PM Onwards</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+ 
+    <!-- Location Section -->
+    <section class="py-24 px-6 max-w-4xl mx-auto">
+      <div class="reveal reveal-up">
+        <a href="https://maps.app.goo.gl/XHubfUEC7H1evaYR8" target="_blank" rel="noopener noreferrer" class="block group">
+          <div class="relative overflow-hidden rounded-[2rem] bg-emerald-50/80 border border-emerald-200 p-8 md:p-12 hover:border-emerald-400/50 shadow-sm transition-all duration-500 backdrop-blur-sm">
+            <div class="absolute inset-0 bg-gradient-to-br from-emerald-100/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            
+            <div class="flex flex-col md:flex-row gap-8 items-center relative z-10">
+              <div class="w-20 h-20 rounded-2xl bg-emerald-100 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:bg-emerald-200 transition-all duration-500 shadow-sm">
+                <i data-lucide="map-pin" class="w-10 h-10 text-emerald-600"></i>
+              </div>
+              
+              <div class="flex-1 text-center md:text-left">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 group-hover:text-emerald-700 transition-colors">Venue</h2>
+                <p class="text-lg text-slate-800 font-medium leading-relaxed mb-6">
+                  # 02, 'Sakala',<br />
+                  Sai Green Park Layout, Gantiganahalli,<br />
+                  Next to Harohalli Lake,<br />
+                  Yelahanka, Bangalore - 560064
+                </p>
+                <div class="inline-flex items-center gap-2 text-emerald-800 font-semibold group-hover:translate-x-2 transition-transform duration-300 bg-emerald-200/50 px-4 py-2 rounded-lg">
+                  Open in Google Maps <i data-lucide="navigation" class="w-4 h-4"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+ 
+    <!-- Family & Sign-off Section -->
+    <section class="py-24 px-6 flex flex-col items-center justify-center relative">
+      <div class="reveal reveal-up" data-delay="200">
+        <div class="relative w-72 h-72 md:w-96 md:h-96 rounded-2xl p-3 bg-white/80 border border-slate-300 shadow-xl mx-auto mb-12 group overflow-hidden rotate-1 hover:rotate-0 transition-all duration-500 backdrop-blur-sm">
+          <img
+            id="family-img"
+            src="https://lh3.googleusercontent.com/d/1HOOHJ0CBBbknpJWu0bUONy4RvYRVR8jL"
+            alt="Family Picture"
+            class="w-full h-full object-cover rounded-xl grayscale hover:grayscale-0 transition-all duration-700 z-10 relative shadow-inner bg-slate-200"
+          />
+        </div>
+      </div>
+ 
+      <div class="reveal reveal-up" data-delay="400">
+        <div class="text-center space-y-6">
+          <p class="text-slate-800 font-medium text-lg">Awaiting your presence</p>
+          <div class="flex items-center justify-center gap-3">
+            <span class="w-12 h-px bg-slate-400"></span>
+            <i data-lucide="heart" class="w-5 h-5 text-emerald-600 fill-emerald-600"></i>
+            <span class="w-12 h-px bg-slate-400"></span>
+          </div>
+          <h2 class="text-4xl md:text-5xl font-light text-slate-900 tracking-wide font-wavy-script">
+            Samarth <span class="text-emerald-600 font-medium font-sans">&</span> Family
+          </h2>
+        </div>
+      </div>
+    </section>
+  </main>
+ 
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+ 
+    // Scroll Progress Bar Logic
+    const scrollProgress = document.getElementById('scroll-progress');
+    window.addEventListener('scroll', () => {
+      const totalScroll = document.documentElement.scrollTop;
+      const windowHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scroll = `${(totalScroll / windowHeight) * 100}%`;
+      scrollProgress.style.width = scroll;
+    });
+ 
+    // Reveal Animation Logic (Intersection Observer)
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+ 
+    document.querySelectorAll('.reveal').forEach(el => {
+      const delay = el.getAttribute('data-delay');
+      if (delay) {
+        el.style.transitionDelay = `${delay}ms`;
+      }
+      observer.observe(el);
+    });
+ 
+    // Image Error Fallback Logic
+    const familyImg = document.getElementById('family-img');
+    familyImg.onerror = function() {
+      this.onerror = null;
+      this.src = "https://images.unsplash.com/photo-1511895426328-dc8714191300?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80";
+    };
+  </script>
+</body>
+</html>
